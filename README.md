@@ -1,6 +1,7 @@
 <<<<<<< HEAD
 # TugasKu — Aplikasi Manajemen Tugas Kuliah (Flutter + Firebase)
-
+LINK DEMO FINAL PROJECT PEMROGRAMAN SELULER KELOMPOK 2:
+https://drive.google.com/file/d/1xb6r3frf1LIpaB5brzCuLI3FH1dXimDz/view?usp=drive_link
 Project ini adalah implementasi dari desain yang sudah kamu buat:
 splash screen, onboarding, izin notifikasi, setup profil, dashboard,
 list tugas, kalender, detail tugas, notifikasi, statistik, profile,
