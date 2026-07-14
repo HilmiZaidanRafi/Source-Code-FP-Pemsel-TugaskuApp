@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "126179314207",
+    "project_id": "tugasku-app-a53f0",
+    "storage_bucket": "tugasku-app-a53f0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:126179314207:android:04824e4454e13ed5f5232a",
+        "android_client_info": {
+          "package_name": "com.example.tugasku_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6CZgGjbuSASIQakfMr4H7kL4cr6PrI0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:126179314207:android:5456025a9ed1fb6bf5232a",
+        "android_client_info": {
+          "package_name": "com.tugasku.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6CZgGjbuSASIQakfMr4H7kL4cr6PrI0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

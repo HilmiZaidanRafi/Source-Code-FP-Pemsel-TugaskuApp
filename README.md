@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TugasKu — Aplikasi Manajemen Tugas Kuliah (Flutter + Firebase)
 
 Project ini adalah implementasi dari desain yang sudah kamu buat:
@@ -124,4 +125,6 @@ Alur aplikasi:
 
 Semua warna ini didefinisikan di `lib/theme/app_theme.dart` — cukup ubah
 di satu tempat kalau ingin menyesuaikan ke desain final.
+=======
+>>>>>>> fc20bc22e306e21ce76701e719ea292c96633fff
 # Source-Code-FP-Pemsel-TugaskuApp
